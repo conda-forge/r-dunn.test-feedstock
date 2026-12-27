@@ -3,7 +3,7 @@
 
 package:
   name: r-dunn.test
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e9437f381eb51d38e25d70eb507ba57601a14cd431c511b254f4a312da3e3378
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
